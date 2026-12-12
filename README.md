@@ -1,5 +1,5 @@
 # 💫 About Me:
-Learning linux right now<br>
+Learning DevOps<br>
 
 
 ## 🌐 Socials:
