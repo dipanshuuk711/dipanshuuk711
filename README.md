@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **dipanshuuk711@gmail.com**
 
-- 📄 Know about my experiences [https://github.com/dipanshuuk711/Resume/blob/main/Resume.pdf](https://github.com/dipanshuuk711/Resume/blob/main/Resume.pdf)
+- 📄 Know about my experiences [https://github.com/dipanshuuk711/Resume/blob/main/Dipanshu_Resume_Linux.pdf](https://github.com/dipanshuuk711/Resume/blob/main/Dipanshu_Resume_Linux.pdf))
 
 - ⚡ Fun fact **I am from a Non_tech Background**
 
