@@ -14,5 +14,3 @@
 ![](https://streak-stats.demolab.com/?user=dipanshuuk711&theme=great-gatsby&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=dipanshuuk711&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dipanshuuk711&limit=5&theme=dark&combine_all_yearly_contributions=true)
